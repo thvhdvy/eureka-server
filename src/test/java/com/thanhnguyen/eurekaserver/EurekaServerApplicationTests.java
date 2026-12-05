@@ -5,8 +5,8 @@ import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.test.context.ActiveProfiles;
 
 @SpringBootTest(properties = {
-        "spring.cloud.config.enabled=false",
-        "spring.cloud.config.import-check.enabled=false"
+        "spring.cloud.config.fail-fast=false",
+        "spring.cloud.config.retry.enabled=false"
 })
 @ActiveProfiles("test")
 class EurekaServerApplicationTests {
