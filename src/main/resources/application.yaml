@@ -1,5 +1,9 @@
 spring:
   application:
     name: eureka-server
+---
+spring:
   config:
+    activate:
+      on-profile: "!test"
     import: configserver:http://config-server:8888
